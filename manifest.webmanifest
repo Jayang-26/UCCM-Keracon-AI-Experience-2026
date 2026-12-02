@@ -1,0 +1,16 @@
+{
+  "name": "Universal Cornea Care Mission - KERACON 2027",
+  "short_name": "UCCM AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0C1A3A",
+  "theme_color": "#0C1A3A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
